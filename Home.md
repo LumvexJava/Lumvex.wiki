@@ -1,6 +1,6 @@
 # Welcome to the Lumvex Wiki
 
-Welcome to the official documentation for **Lumvex Core**, a code-first, real-time path tracing game engine for Java. 
+Welcome to the official documentation for **Lumvex Core**, a game engine for Java (you already know that). 
 
 Because Lumvex operates as a library without a standalone visual editor, scenes, materials, and gameplay logic are written directly in Java using the `dev.lumvex.game` package.
 
