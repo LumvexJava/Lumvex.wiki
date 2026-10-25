@@ -18,3 +18,20 @@ public class Portal extends GameObject {
     }
 }
 ```
+
+```java
+package org.example;
+
+import dev.lumvex.game.ObjectScript;
+import dev.lumvex.game.OnTrigger;
+
+public class PortalTravel extends ObjectScript {
+    // Triggers when an object tagged "player" enters the volume
+    @OnTrigger("player")
+    void travel() {
+        System.out.println("Travelling to a new scene!");
+        // Switch to a new scene
+        loadScene(NextScene.class);
+    }
+}
+```
