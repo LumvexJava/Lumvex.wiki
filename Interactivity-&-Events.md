@@ -17,3 +17,27 @@ public class DoorMotion extends ObjectScript {
     }
 }
 ```
+
+You can trigger this event from a button using `@OnClick`:
+
+```java
+package org.example;
+
+import dev.lumvex.game.GameObject;
+import dev.lumvex.game.ObjectScript;
+import dev.lumvex.game.OnClick;
+
+public class Switch extends ObjectScript {
+    private final GameObject targetDoor;
+
+    public Switch(GameObject targetDoor) {
+        this.targetDoor = targetDoor;
+    }
+
+    @OnClick
+    void pushButton() {
+        // Triggers the @Event("toggleDoor") method on the door
+        targetDoor.call("toggleDoor");
+    }
+}
+```
