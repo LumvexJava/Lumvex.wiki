@@ -16,6 +16,6 @@ public class Materials {
     public static final Material LAMP_GLOW = Material.color(Color.WHITE).withEmission(new Color(1f, 0.7f, 0.35f), 40);
     public static final Material RED = Material.color(new Color(0.9f, 0.0f, 0.0f));
     public static final Material GREEN = Material.color(new Color(0.0f, 0.8f, 0.0f));
-    public static final Material BlUE = Material.color(new Color(0.0f, 0.1f, 0.7f));
+    public static final Material BLUE = Material.color(new Color(0.0f, 0.1f, 0.7f));
 }
 ```
